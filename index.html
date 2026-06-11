@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏏 Cricket <span style="color: rgb(102, 12, 103);">Store</span></h1>
+        <input type="text" id="searchBox" placeholder="Search products...">
+    </header>
+
+    <section class="banner">
+        <h2><span style="color: rgb(237, 146, 34);">All Cricket</span> <span style="color: rgb(243, 247, 244);">Products</span> <span style="color: rgb(38, 235, 84);">Available Here</span></h2>
+        <p>Bats, Balls, Gloves, Pads, Helmets and More</p>
+    </section>
+
+    <section class="products" id="productContainer">
+
+        <div class="product">
+            <img src="/asserts/bat.webp" alt="Cricket Bat">
+            <h3>Cricket Bat</h3>
+            <p>₹2,999</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="/asserts/ball.webp" alt="Cricket Ball">
+            <h3>Cricket Ball</h3>
+            <p>₹499</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="/asserts/gloves.webp" alt="Batting Gloves">
+            <h3>Batting Gloves</h3>
+            <p>₹1,299</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="/asserts/helmet.webp" alt="Cricket Helmet">
+            <h3>Helmet</h3>
+            <p>₹1,999</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="/asserts/pads.jpg" alt="Leg Pads">
+            <h3>Leg Pads</h3>
+            <p>₹1,799</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="/asserts/kit.webp" alt="Kit Bag">
+            <h3>Kit Bag</h3>
+            <p>₹2,499</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </section>
+
+    <div class="cart">
+        🛒 Cart Items: <span id="cartCount">0</span>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
